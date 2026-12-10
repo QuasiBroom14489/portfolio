@@ -1,1 +1,8 @@
-{ "cleanUrls": true, "trailingSlash": false }
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/resale", "destination": "https://resale-grader.vercel.app/" },
+    { "source": "/resale/:path*", "destination": "https://resale-grader.vercel.app/:path*" }
+  ]
+}
