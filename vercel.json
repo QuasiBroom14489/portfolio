@@ -1,6 +1,12 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/.well-known/apple-app-site-association",
+      "headers": [{ "key": "Content-Type", "value": "application/json" }]
+    }
+  ],
   "rewrites": [
     { "source": "/resale", "destination": "https://resale-grader.vercel.app/" },
     { "source": "/resale/:path*", "destination": "https://resale-grader.vercel.app/:path*" }

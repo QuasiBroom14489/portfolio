@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "9KL4YUCX2A.com.zane.vesper.mobile"
+        ],
+        "components": [
+          {
+            "/": "/vesper",
+            "comment": "Meta AI returning to Vesper"
+          }
+        ]
+      }
+    ]
+  }
+}
