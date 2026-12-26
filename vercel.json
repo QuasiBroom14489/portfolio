@@ -8,6 +8,7 @@
     }
   ],
   "rewrites": [
+    { "source": "/vesper/:path*", "destination": "/vesper" },
     { "source": "/resale", "destination": "https://resale-grader.vercel.app/" },
     { "source": "/resale/:path*", "destination": "https://resale-grader.vercel.app/:path*" }
   ]

@@ -1,0 +1,30 @@
+---
+// Meta AI returns to the Vesper app through this address. iOS normally opens the app itself;
+// this page passes the link on when it opens Safari instead. The link carries a sign-in reply,
+// so nothing else loads here: no analytics, no shared layout.
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Open Vesper</title>
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 20px; background: #1a1b26; color: #c0caf5; font: 18px/1.5 system-ui, sans-serif; text-align: center; }
+      a { background: #ff9e64; color: #1a1b26; padding: 14px 28px; border-radius: 999px; font-weight: 600; text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <p>Finish connecting your glasses in Vesper.</p>
+    <a id="open" href="vesper://">Open Vesper</a>
+    <script is:inline>
+      if (new URLSearchParams(location.search).has('metaWearablesAction')) {
+        var link = 'vesper://meta' + location.pathname + location.search;
+        document.getElementById('open').href = link;
+        location.href = link;
+      }
+    </script>
+  </body>
+</html>

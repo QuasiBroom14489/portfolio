@@ -9,6 +9,9 @@
           {
             "/": "/vesper",
             "comment": "Meta AI returning to Vesper"
+          },
+          {
+            "/": "/vesper/*"
           }
         ]
       }
